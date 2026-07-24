@@ -1,0 +1,3 @@
+*.csv
+waste_dataset_split
+.venv
